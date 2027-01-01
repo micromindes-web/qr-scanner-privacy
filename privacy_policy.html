@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Fast Offline QR Scanner</title>
+    <style>
+        :root {
+            --primary-color: #0088cc;
+            --primary-gradient: linear-gradient(135deg, #00d2ff 0%, #0088cc 100%);
+            --background-color: #121824;
+            --surface-color: #1e2640;
+            --on-background: #e2e8f0;
+            --on-surface: #cbd5e1;
+            --text-muted: #94a3b8;
+            --border-color: #334155;
+            --accent-color: #3b82f6;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--background-color);
+            color: var(--on-background);
+            line-height: 1.6;
+            padding: 0;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .logo-container {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 96px;
+            height: 96px;
+            background: var(--surface-color);
+            border-radius: 20px;
+            margin-bottom: 16px;
+            border: 2px solid var(--accent-color);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo-svg {
+            width: 72px;
+            height: 72px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .meta-info {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-top: 12px;
+            background-color: rgba(59, 130, 246, 0.1);
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+        }
+
+        main {
+            background-color: var(--surface-color);
+            border-radius: 16px;
+            padding: 32px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            color: var(--on-background);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 12px;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            margin-top: 18px;
+            margin-bottom: 8px;
+            color: var(--on-background);
+        }
+
+        p {
+            margin-bottom: 16px;
+            font-size: 1rem;
+            color: var(--on-surface);
+        }
+
+        ul, ol {
+            margin-bottom: 16px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 1rem;
+            color: var(--on-surface);
+        }
+
+        li strong {
+            color: var(--on-background);
+        }
+
+        code {
+            background-color: rgba(255, 255, 255, 0.08);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.88em;
+            word-break: break-word;
+        }
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: #60a5fa;
+            text-decoration: underline;
+        }
+
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 16px 0 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.92rem;
+            background-color: rgba(18, 24, 36, 0.45);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: top;
+            color: var(--on-surface);
+        }
+
+        th {
+            background-color: rgba(59, 130, 246, 0.14);
+            color: var(--on-background);
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background-color: rgba(255, 255, 255, 0.03);
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            font-style: italic;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background-color: var(--border-color);
+            margin: 32px 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 24px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px 12px;
+            }
+
+            main {
+                padding: 16px;
+                border-radius: 12px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <svg class="logo-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="2" width="6" height="6" stroke="#00d2ff" stroke-width="2" stroke-linejoin="round"/>
+                    <rect x="4" y="4" width="2" height="2" fill="#00d2ff"/>
+                    <rect x="16" y="2" width="6" height="6" stroke="#00d2ff" stroke-width="2" stroke-linejoin="round"/>
+                    <rect x="18" y="4" width="2" height="2" fill="#00d2ff"/>
+                    <rect x="2" y="16" width="6" height="6" stroke="#00d2ff" stroke-width="2" stroke-linejoin="round"/>
+                    <rect x="4" y="18" width="2" height="2" fill="#00d2ff"/>
+                    <path d="M16 16H18V18H16V16ZM18 18H20V20H18V18ZM20 16H22V18H20V16ZM16 20H18V22H16V20ZM18 20H20V22H18V20ZM20 20H22V22H20V20ZM16 12H18V14H16V12ZM12 16H14V18H12V16ZM12 20H14V22H12V20ZM12 12H14V14H12V12ZM20 10H22V12H20V10ZM10 16H12V18H10V16ZM10 20H12V22H10V20ZM20 12H22V14H20V12ZM16 10H18V12H16V10ZM12 10H14V12H12V10ZM14 14H16V16H14V14ZM14 18H16V20H14V18ZM22 14H24V16H22V14Z" fill="#0088cc"/>
+                </svg>
+            </div>
+            <h1>Fast Offline QR Scanner</h1>
+            <p class="subtitle">Secure, fast, and offline-first scanning experience</p>
+            <span class="meta-info">Effective &amp; Last Updated: January 1, 2027 &bull; Package: com.aistudio.qrscanner.hdwkzt</span>
+        </header>
+
+        <main>
+            <p>Welcome to <strong>Fast Offline QR Scanner</strong> ("the App"), developed and published by <strong>Micromindes</strong> ("we", "us", or "our"). We are committed to protecting your personal privacy. This Privacy Policy explains how information is collected, used, shared, and protected when you download, install, and use the App, in compliance with global privacy regulations including the <strong>General Data Protection Regulation (GDPR)</strong>, <strong>California Consumer Privacy Act (CCPA / CPRA)</strong>, <strong>Children’s Online Privacy Protection Act (COPPA)</strong>, and the store policies of the <strong>Google Play Store</strong> and <strong>Huawei AppGallery</strong>.</p>
+
+            <p>Please read this Privacy Policy carefully. By installing or using the App, you agree to the practices described in this document. If you do not agree, please do not use the App.</p>
+
+            <hr>
+
+            <h2>1. About the App</h2>
+            <p><strong>Fast Offline QR Scanner</strong> is an offline-first utility engineered for speed, reliability, and privacy. Core features include:</p>
+            <ul>
+                <li>Real-time scanning and decoding of QR codes and barcodes via your device camera or selected gallery images.</li>
+                <li>Creating custom QR codes and barcodes (URLs, plain text, Wi-Fi credentials, contacts, emails, phone numbers, SMS, and more) and saving or sharing them.</li>
+                <li>Organizing and exporting a private, local history of scanned and generated codes stored strictly on your device.</li>
+                <li>Displaying standard banner, interstitial, and rewarded advertisements through store-specific advertising SDKs (Google AdMob on Google Play builds; Huawei Petal Ads on Huawei AppGallery builds) to support free updates.</li>
+            </ul>
+
+            <h2>2. Information We Collect and Process</h2>
+            <p>We follow a strict <strong>data-minimization</strong> principle:</p>
+            <ul>
+                <li><strong>No Accounts &amp; No Backend Servers:</strong> We do not require account registration, login, or sign-up. We do not operate backend servers or cloud databases.</li>
+                <li><strong>No Personal Information Collected by Us:</strong> We do not collect, store, rent, or sell personally identifiable information (PII) such as your name, email address, phone number, contacts, photos, or precise GPS location.</li>
+            </ul>
+
+            <h3>A. Device Permissions Summary</h3>
+            <p>You can grant, review, or revoke permissions at any time in your Android device settings:</p>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Permission</th>
+                            <th>Scope / Build</th>
+                            <th>Purpose</th>
+                            <th>Sent to Our Servers?</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>android.permission.CAMERA</code></td>
+                            <td>All builds</td>
+                            <td>Capture real-time camera frames to scan and decode QR codes and barcodes locally on-device.</td>
+                            <td><strong>No</strong> (processed strictly in-memory)</td>
+                        </tr>
+                        <tr>
+                            <td><code>android.permission.INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                            <td>All builds</td>
+                            <td>Load ads from store-specific ad SDKs, check network availability, and open external URLs or this Privacy Policy only when initiated by you.</td>
+                            <td><strong>No</strong> (handled by ad SDKs / browser)</td>
+                        </tr>
+                        <tr>
+                            <td><code>android.permission.WRITE_EXTERNAL_STORAGE</code></td>
+                            <td>Android 9 (API 28) &amp; below only</td>
+                            <td>Save generated QR code images to device storage when you explicitly tap Save. Android 10+ uses scoped storage.</td>
+                            <td><strong>No</strong></td>
+                        </tr>
+                        <tr>
+                            <td><code>android.permission.VIBRATE</code></td>
+                            <td>All builds</td>
+                            <td>Provide optional haptic vibration feedback on successful scan.</td>
+                            <td><strong>No</strong></td>
+                        </tr>
+                        <tr>
+                            <td><code>com.google.android.gms.permission.AD_ID</code></td>
+                            <td><strong>Google Play builds only</strong></td>
+                            <td>Allow Google AdMob on Android 13+ to serve ads, measure performance, and prevent fraud. Not included in Huawei AppGallery builds.</td>
+                            <td><strong>No</strong> (processed by Google AdMob)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>B. Local Scan and Creation History</h3>
+            <ul>
+                <li><strong>Storage:</strong> Your scanned and generated codes (including favorites/tags) are stored locally in the App's private sandboxed database (Android SQLite / Room).</li>
+                <li><strong>No Cloud Sync:</strong> Your history never leaves your device unless you explicitly choose to export or share it.</li>
+                <li><strong>Full User Control:</strong> You can delete individual items, clear your entire history inside the App, or permanently erase all local data by clearing App storage or uninstalling the App.</li>
+            </ul>
+
+            <h2>3. Third-Party SDKs and Advertising Partners</h2>
+            <p>To keep <strong>Fast Offline QR Scanner</strong> free, the App integrates store-specific third-party SDKs. <strong>Only the advertising SDK matching your app store distribution is included in your installed APK/AAB:</strong></p>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>SDK / Library</th>
+                            <th>Provider</th>
+                            <th>Included In</th>
+                            <th>Data Processed</th>
+                            <th>Policy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Google AdMob</strong></td>
+                            <td>Google Ireland Limited / Google LLC</td>
+                            <td>Google Play builds only</td>
+                            <td>GAID, IP address (coarse location/fraud), device model, OS version, diagnostics, ad telemetry</td>
+                            <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Huawei Petal Ads / HMS Core</strong></td>
+                            <td>Huawei Services (Hong Kong) Co., Limited</td>
+                            <td>Huawei AppGallery builds only</td>
+                            <td>OAID, network status, carrier/region, language, device brand/model, screen size, ad telemetry</td>
+                            <td><a href="https://developer.huawei.com/consumer/en/doc/HMSCore-Guides/petal-ads-privacy-statement-0000001050064978" target="_blank" rel="noopener noreferrer">Huawei Petal Ads</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Google ML Kit Barcode Scanning</strong></td>
+                            <td>Google LLC</td>
+                            <td>All builds</td>
+                            <td>Camera frames / selected images processed <strong>100% locally on-device</strong></td>
+                            <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>ZXing Core</strong></td>
+                            <td>Open Source (Apache 2.0)</td>
+                            <td>All builds</td>
+                            <td>On-device QR/barcode generation; no network access</td>
+                            <td>Local library</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="highlight-box">
+                <p><strong>Managing Ad Personalization:</strong> You can reset your advertising ID or opt out of personalized ads at any time in device settings (Android/Google: Settings &gt; Google &gt; Ads; Huawei HMS: Settings &gt; Privacy &gt; Ads and Privacy).</p>
+            </div>
+
+            <h2>4. Google Play Data Safety &amp; Data Deletion</h2>
+            <ul>
+                <li><strong>No User Account:</strong> Because <strong>Fast Offline QR Scanner</strong> does not offer user accounts or cloud storage, there is no server-side account or personal profile to delete.</li>
+                <li><strong>Deleting Local Data:</strong> To delete all data stored by the App on your device, open the App's <strong>History / Settings</strong> and select <strong>Clear History</strong>, or go to Android <strong>Settings &gt; Apps &gt; Fast Offline QR Scanner &gt; Storage &gt; Clear Data</strong>, or uninstall the App.</li>
+                <li><strong>Ad Partner Data:</strong> Any device-level advertising telemetry collected by Google AdMob or Huawei Petal Ads is governed by their respective retention and deletion policies.</li>
+            </ul>
+
+            <h2>5. Third-Party Links &amp; Scanned Content</h2>
+            <p>When you scan a QR code or barcode containing an external website URL, phone number, email address, Wi-Fi configuration, or map location, <strong>Fast Offline QR Scanner</strong> displays the decoded content so you can decide whether to open it. We do not control and are not responsible for the privacy practices, security, or content of third-party websites or external services you choose to visit. Always verify unfamiliar links before opening them.</p>
+
+            <h2>6. Children’s Privacy (COPPA)</h2>
+            <p><strong>Fast Offline QR Scanner</strong> is not directed to children under the age of 13 (or the minimum age required for digital consent in your country). We do not knowingly collect personal information from children. Because we do not operate backend user databases, we do not retain any personal child data. If you believe a child's data was inadvertently processed through a third-party ad network, please contact us at <a href="mailto:micromindes@gmail.com">micromindes@gmail.com</a>.</p>
+
+            <h2>7. Security, Data Retention &amp; International Transfers</h2>
+            <ul>
+                <li><strong>Local Sandboxing:</strong> Local scan and creation history is protected by Android's private application sandbox, isolating it from other apps on your device.</li>
+                <li><strong>Encrypted Transit:</strong> Outbound network connections (such as ad requests or user-initiated web links) are secured via <strong>HTTPS / TLS</strong>.</li>
+                <li><strong>Retention:</strong> Local history remains on your device only until you delete it or uninstall the App. We retain zero copies on any server.</li>
+                <li><strong>International Transfers:</strong> We do not transfer your data internationally. Third-party advertising partners (Google and Huawei) may process standard ad telemetry on servers outside your country under their respective legal transfer safeguards.</li>
+            </ul>
+
+            <h2>8. Your Privacy Rights (GDPR &amp; CCPA / CPRA)</h2>
+            <p>Depending on your jurisdiction (including the EEA/UK under GDPR and California under CCPA/CPRA), you have the right to:</p>
+            <ol>
+                <li><strong>Access &amp; Portability:</strong> View, copy, export (plain text/share), or inspect your scan and creation history directly inside the App.</li>
+                <li><strong>Erasure / Deletion:</strong> Delete individual records, clear all history inside the App, or uninstall the App to permanently erase all local data.</li>
+                <li><strong>Opt-Out of Targeted Advertising / Sharing:</strong> Restrict or reset your advertising identifier (GAID/OAID) in your device settings as outlined in Section 3.</li>
+                <li><strong>Non-Discrimination:</strong> We will never deny core scanning features or discriminate against you for exercising your privacy rights.</li>
+            </ol>
+
+            <h2>9. First-Launch Consent (Huawei AppGallery &amp; Store Compliance)</h2>
+            <p>On first launch, <strong>Fast Offline QR Scanner</strong> displays a mandatory Privacy &amp; Data Security Agreement dialog before initializing scanning or advertising features. You may:</p>
+            <ul>
+                <li>Tap <strong>Agree &amp; Let's Go</strong> to accept this Privacy Policy and use the App.</li>
+                <li>Tap <strong>View Full Privacy Policy</strong> to read this document online.</li>
+                <li>Tap <strong>Decline &amp; Exit</strong> to close the App immediately without initializing optional services.</li>
+            </ul>
+            <p>Camera permission is requested only when you actively open the Scanner screen.</p>
+
+            <h2>10. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy periodically to reflect app improvements, SDK changes, or legal requirements. Any updates will be published on this page with an updated <strong>Last Updated</strong> date. Continued use of the App after changes take effect constitutes acceptance of the revised policy.</p>
+
+            <h2>11. Contact Us</h2>
+            <p>If you have any questions, privacy requests, or concerns regarding <strong>Fast Offline QR Scanner</strong>, please contact:</p>
+            <ul>
+                <li><strong>Developer:</strong> Micromindes</li>
+                <li><strong>Email:</strong> <a href="mailto:micromindes@gmail.com">micromindes@gmail.com</a></li>
+                <li><strong>Privacy Portal / Repository:</strong> <a href="https://github.com/micromindes-web/qr-scanner-privacy" target="_blank" rel="noopener noreferrer">https://github.com/micromindes-web/qr-scanner-privacy</a></li>
+            </ul>
+        </main>
+
+        <footer>
+            <p>&copy; 2027 Fast Offline QR Scanner &mdash; Micromindes. All Rights Reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
